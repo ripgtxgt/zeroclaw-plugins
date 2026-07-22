@@ -1,0 +1,10 @@
+name = "pyth-price-guard"
+version = "0.1.0"
+description = "Fail-closed Pyth price preflight: freshness, confidence width, EMA divergence, and future-timestamp checks"
+author = "ripgtxgt"
+wasm_path = "pyth_price_guard.wasm"
+capabilities = ["tool"]
+# http_client: fetch one requested price feed from the configured Pyth Hermes
+# endpoint. TLS is performed host-side.
+# config_read: read the endpoint/API key and operator-owned safety thresholds.
+permissions = ["http_client", "config_read"]
