@@ -85,4 +85,4 @@ Detailed reproduction and dated evidence: https://github.com/ripgtxgt/zeroclaw-p
 
 ## Message 5 - bounty submission reference
 
-Superteam submission: [SUPERTEAM_URL]
+Superteam submission: https://superteam.fun/earn/listing/zeroclaw

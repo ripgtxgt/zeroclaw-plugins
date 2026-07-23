@@ -12,7 +12,7 @@ inputs before any price-sensitive Solana workflow continues.
 
 ## Submission URL
 
-[DISCORD_SHOWCASE_URL]
+https://discord.com/channels/1472154792351760419/1527427886410109029/1529694489285758999
 
 ## Code
 

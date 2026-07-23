@@ -117,3 +117,40 @@ configurable instead of hard-coding an unauthenticated endpoint.
 
 - <https://docs.pyth.network/price-feeds/core/upgrade>
 - <https://docs.pyth.network/price-feeds/core/upgrade/preparing>
+
+## Publication and submission
+
+Verified on 2026-07-23 (Asia/Shanghai):
+
+- public fork:
+  <https://github.com/ripgtxgt/zeroclaw-plugins>;
+- bounty branch:
+  <https://github.com/ripgtxgt/zeroclaw-plugins/tree/feat/pyth-price-guard>;
+- published video:
+  <https://github.com/ripgtxgt/zeroclaw-plugins/blob/feat/pyth-price-guard/showcase/pyth-price-sentinel/demo/pyth-price-sentinel-demo.mp4>;
+- ZeroClaw `#solana-bounty` showcase:
+  <https://discord.com/channels/1472154792351760419/1527427886410109029/1529694489285758999>;
+- Superteam returned `Submission Received!` and exposed `Edit Submission`
+  after the final submit action;
+- the account's free-credit display changed from 3 to 2 while the monetary
+  display remained `$0`; no payment or wallet action occurred; and
+- no upstream registry pull request was opened, as required by the live bounty
+  instructions.
+
+## Final post-submission recheck
+
+After the external submission, the current branch was rechecked:
+
+- `cargo fmt --check`: passed;
+- `cargo test --locked`: 15 passed, 0 failed;
+- host clippy with warnings denied: passed;
+- `wasm32-wasip2` clippy with warnings denied: passed;
+- locked `wasm32-wasip2` release build: passed; and
+- UTF-8 registry metadata check: passed, with
+  `pyth-price-guard@0.1.0` correctly reported as pending unpublished source.
+
+The repository's broader packager unit suite is Linux-oriented. A direct
+Windows run cannot exercise its named-pipe and symlink-permission fixtures, and
+the available WSL image has Python 3.10 while the packager requires Python
+3.11+. These environment-only limitations do not affect the component checks
+above or the previously completed package dry run.
