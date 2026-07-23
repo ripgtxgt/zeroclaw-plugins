@@ -16,11 +16,11 @@ inputs before any price-sensitive Solana workflow continues.
 
 ## Code
 
-[CODE_URL]
+https://github.com/ripgtxgt/zeroclaw-plugins/tree/feat/pyth-price-guard
 
 ## Video
 
-[VIDEO_URL]
+https://github.com/ripgtxgt/zeroclaw-plugins/blob/feat/pyth-price-guard/showcase/pyth-price-sentinel/demo/pyth-price-sentinel-demo.mp4
 
 ## Notes
 
